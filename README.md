@@ -282,9 +282,3 @@ pip install -r requirements.txt
 ```
 
 > **Note:** `torch` and `diffusers` are only required for the super-resolution step in `data_fetcher.py`. If you skip super-resolution and use original-resolution images only, these can be omitted.
-
----
-
-## License
-
-See `LICENSE` for details.
